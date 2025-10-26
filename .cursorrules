@@ -1,0 +1,39 @@
+# Orbit Project Rules
+
+## Tech Stack
+- Mobile: React Native + Expo (SDK 51+), TypeScript, Expo Router
+- Backend: Node.js + Fastify, TypeScript, PostgreSQL
+- State: TanStack Query for mobile
+- Styling: NativeWind (Tailwind for React Native)
+
+## Coding Standards
+- Use TypeScript strict mode
+- Functional components with hooks (React)
+- Async/await over promises
+- Descriptive variable names
+- Error handling with try-catch
+- Zod for validation
+
+## File Structure
+- Mobile: Feature-based folders in /app
+- API: Controllers, services, and repositories pattern
+- Shared types in /shared
+
+## Security
+- Never log sensitive data (tokens, phone numbers)
+- Hash phone numbers client-side before sending
+- Encrypt Instagram tokens at rest
+- Validate all inputs with Zod
+- Use parameterized queries
+
+## API Conventions
+- RESTful endpoints
+- JWT auth via Bearer token
+- ISO 8601 dates
+- Cursor-based pagination
+- Consistent error responses: { error: string, message: string }
+
+## Git Workflow
+- Feature branches from main
+- Conventional commits (feat:, fix:, docs:, etc.)
+- PR reviews required
